@@ -1,0 +1,6 @@
+{
+  "name": "IDROKIUM",
+  "description": "O'zbekiston mantiqiy salohiyat va IQ darajasini baholash va oshirish platformasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
